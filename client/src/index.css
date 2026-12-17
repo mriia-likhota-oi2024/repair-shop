@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  --color-brand-50: #f0f7f6;
+  --color-brand-100: #d9ebe8;
+  --color-brand-200: #b3d6d1;
+  --color-brand-500: #2f7f74;
+  --color-brand-600: #24675e;
+  --color-brand-700: #1d524b;
+  --color-brand-900: #10302c;
+  --color-accent-500: #d9822b;
+}
+
+@layer base {
+  body {
+    @apply bg-stone-50 text-stone-800 antialiased;
+  }
+  h1, h2, h3 {
+    @apply text-stone-900;
+  }
+}

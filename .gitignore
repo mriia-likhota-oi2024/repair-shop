@@ -1,0 +1,16 @@
+# залежності та збірка
+node_modules/
+dist/
+
+# секрети: ключі Supabase лише локально
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+*.iml
+
+# системні файли
+.DS_Store
+Thumbs.db
